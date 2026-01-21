@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Polytech_Website</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+  <h1>Polytech_Website</h1>
+  <p>Votre plateforme de cours et ressources scientifiques</p>
+  <nav>
+    <a href="index.html">Accueil</a>
+    <a href="matiere.html?matiere=analyse-circuits">Analyse des circuits</a>
+    <a href="matiere.html?matiere=anglais">Anglais technique</a>
+    <a href="matiere.html?matiere=architecture">Architecture des ordinateurs</a>
+    <a href="matiere.html?matiere=algorithmique">Algorithmique</a>
+    <a href="matiere.html?matiere=communication">Cours de communication</a>
+    <a href="matiere.html?matiere=reaux">Concepts des réseaux</a>
+    <a href="matiere.html?matiere=sgbd">SGBD</a>
+    <a href="matiere.html?matiere=algebre">Fondamentaux d’algèbre</a>
+    <a href="matiere.html?matiere=analyse">Fondamentaux d’analyse</a>
+    <a href="matiere.html?matiere=physique">Fondamentaux de physique</a>
+    <a href="matiere.html?matiere=ele-sinueux">Éléments sinueux et systèmes</a>
+    <a href="matiere.html?matiere=techniques-recherche">Techniques de recherche</a>
+    <a href="inscription.html">Inscription</a>
+  </nav>
+</header>
+
+<main>
+<section id="actualites">
+<h2>Actualités / Nouveaux cours</h2>
+<ul>
+<li><a href="cours/algorithmique/cours1.pdf" target="_blank">Cours d’Algorithmique – Chapitre 1</a></li>
+<li><a href="cours/physique/cours1.pdf" target="_blank">Cours de Physique – Chapitre 1</a></li>
+<li><a href="cours/algebre/cours1.pdf" target="_blank">Cours d’Algebre – Chapitre 1</a></li>
+</ul>
+</section>
+</main>
+
+<footer>
+<p>© 2026 Polytech_Website | Contact: contact@polytech.com</p>
+</footer>
+
+</body>
+</html>
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Matière</title>
+<link rel="stylesheet" href="style.css">
+<script>
+  // Exemple pour récupérer la matière depuis l'URL
+  const urlParams = new URLSearchParams(window.location.search);
+  const matiere = urlParams.get('matiere');
+  document.addEventListener("DOMContentLoaded", () => {
+    document.getElementById("matiereTitre").innerText = matiere.replace("-", " ");
+  });
+</script>
+</head>
+<body>
+<header>
+  <h1 id="matiereTitre">Matière</h1>
+  <a href="index.html">Retour accueil</a>
+</header>
+
+<main>
+<section id="cours">
+<h2>Cours disponibles</h2>
+<ul>
+<li><a href="cours/algorithmique/cours1.pdf" target="_blank">Chapitre 1</a></li>
+<li><a href="cours/algorithmique/cours2.pdf" target="_blank">Chapitre 2</a></li>
+</ul>
+</section>
+</main>
+
+<footer>
+<p>© 2026 Polytech_Website</p>
+</footer>
+</body>
+</html>
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Inscription</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+<h1>Inscription</h1>
+<a href="index.html">Retour accueil</a>
+</header>
+
+<main>
+<section>
+<h2>Formulaire d'inscription</h2>
+<form action="https://formspree.io/f/mjggzddg" method="POST">
+<label>Nom :</label>
+<input type="text" name="nom" required>
+<label>Prénom :</label>
+<input type="text" name="prenom" required>
+<label>Email :</label>
+<input type="email" name="email" required>
+<label>Mot de passe :</label>
+<input type="password" name="motdepasse" required>
+<button type="submit">S’inscrire</button>
+</form>
+<p>Un email de validation sera envoyé après l’inscription.</p>
+</section>
+</main>
+
+<footer>
+<p>© 2026 Polytech_Website</p>
+</footer>
+</body>
+</html>
+body { font-family: Arial, sans-serif; margin:0; background:#f4f6f8;}
+header {background:#0d6efd; color:white; padding:20px; text-align:center;}
+header nav {display:flex; flex-wrap:wrap; justify-content:center; margin-top:10px;}
+header nav a {color:white; margin:5px 10px; text-decoration:none; font-weight:bold;}
+main {padding:15px; max-width:900px; margin: auto;}
+ul {list-style:none; padding:0;}
+li {margin:10px 0;}
+footer {text-align:center; padding:10px; background:#eee; margin-top:20px;}
+input, button {display:block; margin:10px 0; padding:8px; width:100%; max-width:400px;}
+button {background:#0d6efd; color:white; border:none; cursor:pointer;}
+button:hover {background:#094bb5;}
+/cours
+    /algorithmique
+        cours1.pdf
+        cours2.pdf
+    /physique
+        cours1.pdf
+    /algebre
+        cours1.pdf
+index.html
+matiere.html
+inscription.html
+style.css
